@@ -1,4 +1,4 @@
-## Product Backlog (User Stories) & Techical Enablers
+## Product Backlog User Stories & Techical Enablers
 
 **User Stories**
 | ID | Role | User Story | Priority | Sprint | Assignee | Estimate |
