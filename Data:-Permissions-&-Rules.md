@@ -1,16 +1,21 @@
-**Permissions Matrix**
+**List of Role access**
 
-| Function / View | System Admin | Booking Admin | Marketing Manager | Ski Shop | Finance |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **Log in to the system** | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 |
-| **Change system basic information/prices**| 🟢 | 🔴 | 🔴 | 🔴 | 🔴 |
-| **Search and add customers** | 🟢 | 🟢 | 🟢 | 🟢 | 🔴 |
-| **Create/change accommodation bookings** | 🟢 | 🟢 | 🔴 | 🔴 | 🔴 |
-| **Approve companies (credit/discount)** | 🟢 | 🟢 | 🔴 | 🔴 |
-| **Check in/out (Room status)** | 🟢 | 🟢 | 🔴 | 🔴 | 🔴 |
-| **Manage ski equipment (Stock balance)** | 🟢 | 🔴 | 🔴 | 🟢 | 🔴 |
-| **Add equipment to accommodation booking** | 🟢 | 🟢 | 🔴 | 🟢 | 🔴 |
-| **Retrieve invoice data/Payment status** | 🟢 | 🔴 | 🔴 | 🟢 |
-| **View statistics and occupancy reports** | 🟢 | 🔴 | 🟢 | 🔴 | 🟢 |
+**Booking Admin:**
+- 1: Register Customer View (Registrera Kund)
+- 2: Rental View (Uthyrning) 
+- 3: Booking View (Bokningar)
+- 4: Check In- & Out View (In- och utcheckning)
+- 5: Ski-School View (Skidskola)
 
-*( 🟢 = Has access | 🔴 = No access)*
+**System Admin:**
+- 1: Employee View (Personal)
+- 2: Season prices View (Säsongspriser)
+
+**Ski-Shop Employee:**
+- 1: Equipment View (Utrustning)
+- 2: Rental View (Uthyrning)
+- 3: Ski-School View (Skidskola)
+
+**Marketing Manager:**
+- 1: Statistics View (Rapport)
+- 2: Handle Corporate Customers View (Företagskunder, Kredit och Rabatt)
