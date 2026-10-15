@@ -6,6 +6,7 @@
 - 3: Booking View (Bokningar)
 - 4: Check In- & Out View (In- och utcheckning)
 - 5: Ski-School View (Skidskola)
+- 6: Property View (Boende)
 
 **System Admin:**
 - 1: Employee View (Personal)
